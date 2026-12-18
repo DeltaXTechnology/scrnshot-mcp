@@ -157,7 +157,7 @@ Returns `id`, `shareUrl`, `imageUrl`, `downloadCount`, `bytes`, `contentType`.
 ## Development
 
 ```bash
-git clone https://github.com/jusbar23/scrnshot-mcp.git
+git clone https://github.com/DeltaXTechnology/scrnshot-mcp.git
 cd scrnshot-mcp
 npm test
 node bin/scrnshot-mcp.mjs   # stdio server; send newline-delimited JSON-RPC

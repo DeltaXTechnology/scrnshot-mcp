@@ -1,11 +1,11 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.jusbar23/scrnshot-mcp",
+  "name": "io.github.DeltaXTechnology/scrnshot-mcp",
   "title": "scrnshot.to",
   "description": "Upload, annotate, and redact screenshots and get instant scrnshot.to share links from AI agents.",
   "websiteUrl": "https://scrnshot.to",
   "repository": {
-    "url": "https://github.com/jusbar23/scrnshot-mcp",
+    "url": "https://github.com/DeltaXTechnology/scrnshot-mcp",
     "source": "github"
   },
   "version": "1.0.0",

@@ -23,7 +23,7 @@ if (args.includes('--help') || args.includes('-h')) {
       'Usage: scrnshot-mcp',
       '',
       'Runs a Model Context Protocol server over stdin/stdout. Add it to your MCP client',
-      'config instead of running it by hand. See https://github.com/jusbar23/scrnshot-mcp',
+      'config instead of running it by hand. See https://github.com/DeltaXTechnology/scrnshot-mcp',
       '',
       'Environment:',
       '  SCRNSHOT_API_TOKEN   Optional session token for account tools (list_my_screenshots, get_account_status)',
