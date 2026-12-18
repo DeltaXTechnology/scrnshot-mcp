@@ -1,0 +1,51 @@
+{
+  "name": "scrnshot-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for scrnshot.to: upload screenshots, annotate and redact them, and get instant cloud share links from AI coding agents.",
+  "mcpName": "io.github.jusbar23/scrnshot-mcp",
+  "type": "module",
+  "bin": {
+    "scrnshot-mcp": "bin/scrnshot-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node bin/scrnshot-mcp.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "scrnshot",
+    "scrnshot.to",
+    "screenshot",
+    "annotation",
+    "redaction",
+    "share-link",
+    "ai-agents",
+    "cursor",
+    "claude"
+  ],
+  "homepage": "https://scrnshot.to",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jusbar23/scrnshot-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jusbar23/scrnshot-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "Delta X Technology Corp",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
